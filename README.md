@@ -16,5 +16,7 @@ Please report bugs in [Issues](https://github.com/RetchERez/godzilla-monster-mel
 
 ## Screenshots
 
-![Full-color character select](screenshots/v0.90-beta/character-select.png)
-![Mechagodzilla mirror in Quick Match](screenshots/v0.90-beta/mechagodzilla-mirror.png)
+<img src="screenshots/v0.90-beta/character-select.png" alt="Full-color character select" width="400">
+<img src="screenshots/v0.90-beta/mechagodzilla-mirror.png" alt="Mechagodzilla mirror in Quick Match" width="400">
+<img src="screenshots/v0.90-beta/main-menu.png" alt="Main menu with Arcade, Quick Match, and Original Game" width="400">
+<img src="screenshots/v0.90-beta/godzilla-wins.png" alt="Godzilla wins the Quick Match" width="400">
