@@ -20,3 +20,7 @@ Please report bugs in [Issues](https://github.com/RetchERez/godzilla-monster-mel
 <img src="screenshots/v0.90-beta/mechagodzilla-mirror.png" alt="Mechagodzilla mirror in Quick Match" width="400">
 <img src="screenshots/v0.90-beta/main-menu.png" alt="Main menu with Arcade, Quick Match, and Original Game" width="400">
 <img src="screenshots/v0.90-beta/godzilla-wins.png" alt="Godzilla wins the Quick Match" width="400">
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
